@@ -1,4 +1,3 @@
-
 import React, { useState, useEffect, useRef, useCallback } from 'react';
 import { HammerCursor } from './components/HammerCursor';
 import { GameCell } from './components/GameCell';
@@ -34,7 +33,7 @@ const App: React.FC = () => {
 
   // Refs for loop
   const lastSpawnTime = useRef<number>(0);
-  const requestRef = useRef<number>();
+  const requestRef = useRef<number>(0);
 
   // Handle High Score
   useEffect(() => {
